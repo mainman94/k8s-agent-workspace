@@ -17,7 +17,7 @@ ARG TTYD_VERSION=1.7.7
 # renovate: datasource=github-releases depName=astral-sh/uv
 ARG UV_VERSION=0.13.10
 # renovate: datasource=github-releases depName=hashicorp/terraform
-ARG TERRAFORM_VERSION=1.17.2
+ARG TERRAFORM_VERSION=1.17.3
 # renovate: datasource=npm depName=@ast-grep/cli
 ARG AST_GREP_VERSION=0.51.3
 # renovate: datasource=github-releases depName=mikefarah/yq
