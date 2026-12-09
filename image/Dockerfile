@@ -5,7 +5,7 @@ FROM node:26.13.1-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2
 
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-ARG KUBECTL_VERSION=1.37.3
+ARG KUBECTL_VERSION=1.37.4
 # renovate: datasource=github-releases depName=helm/helm
 ARG HELM_VERSION=4.3.2
 # renovate: datasource=github-releases depName=siderolabs/talos
@@ -15,7 +15,7 @@ ARG GH_VERSION=2.106.1
 # renovate: datasource=github-releases depName=tsl0922/ttyd
 ARG TTYD_VERSION=1.7.7
 # renovate: datasource=github-releases depName=astral-sh/uv
-ARG UV_VERSION=0.13.10
+ARG UV_VERSION=0.13.13
 # renovate: datasource=github-releases depName=hashicorp/terraform
 ARG TERRAFORM_VERSION=1.17.3
 # renovate: datasource=npm depName=@ast-grep/cli
