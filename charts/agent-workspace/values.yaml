@@ -25,7 +25,7 @@ presets:
   claude-code:
     package: "@anthropic-ai/claude-code"
     # renovate: datasource=npm depName=@anthropic-ai/claude-code
-    version: "2.1.337"
+    version: "2.1.346"
   codex:
     package: "@openai/codex"
     # renovate: datasource=npm depName=@openai/codex
