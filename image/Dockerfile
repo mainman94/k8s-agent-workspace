@@ -21,7 +21,7 @@ ARG TERRAFORM_VERSION=1.17.3
 # renovate: datasource=npm depName=@ast-grep/cli
 ARG AST_GREP_VERSION=0.51.3
 # renovate: datasource=github-releases depName=mikefarah/yq
-ARG YQ_VERSION=4.54.3
+ARG YQ_VERSION=4.55.1
 # difftastic publishes no checksum file; the sha256 values live in install-tools.sh
 # and must be updated together with this version (a stale pin fails the build).
 # renovate: datasource=github-releases depName=Wilfred/difftastic
