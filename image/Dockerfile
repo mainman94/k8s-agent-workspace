@@ -5,7 +5,7 @@ FROM node:26.15.0-trixie-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe6407
 
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-ARG KUBECTL_VERSION=1.37.4
+ARG KUBECTL_VERSION=1.38.0
 # renovate: datasource=github-releases depName=helm/helm
 ARG HELM_VERSION=4.3.3
 # renovate: datasource=github-releases depName=siderolabs/talos
