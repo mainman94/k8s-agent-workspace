@@ -1,7 +1,7 @@
 # Base image for the agent-workspace chart: the tools an agent needs to work on
 # a cluster, and nothing proprietary. The agent CLI itself (Claude Code, Codex)
 # is installed into the home volume by the chart's init container.
-FROM node:26.15.1-trixie-slim@sha256:93330489917cc57bb5e8a42bed374e39b892d93bb7b8389b61e2a139f434016c
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e
 
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
