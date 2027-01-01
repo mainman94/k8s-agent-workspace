@@ -9,7 +9,7 @@ ARG KUBECTL_VERSION=1.38.0
 # renovate: datasource=github-releases depName=helm/helm
 ARG HELM_VERSION=4.3.3
 # renovate: datasource=github-releases depName=siderolabs/talos
-ARG TALOSCTL_VERSION=1.14.9
+ARG TALOSCTL_VERSION=1.15.0
 # renovate: datasource=github-releases depName=cli/cli
 ARG GH_VERSION=2.108.0
 # renovate: datasource=github-releases depName=tsl0922/ttyd
